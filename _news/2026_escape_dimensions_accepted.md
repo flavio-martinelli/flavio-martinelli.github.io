@@ -1,6 +1,5 @@
 ---
 layout: post
-title: "Lottery Tickets and Escape Dimensions"
 date: 2026-12-08
 inline: true
 related_posts: false
